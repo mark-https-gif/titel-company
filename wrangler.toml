@@ -1,0 +1,5 @@
+# Cloudflare Pages — сайт студии TITEL (статический).
+# Деплой: powershell -ExecutionPolicy Bypass -File .\deploy.ps1
+# или: npx wrangler pages deploy . --project-name=titel-company --branch=main
+name = "titel-company"
+compatibility_date = "2026-12-16"
